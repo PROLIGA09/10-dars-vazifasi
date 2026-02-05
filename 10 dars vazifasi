@@ -1,0 +1,175 @@
+# 1 chi misol
+# from collections import namedtuple
+# Student = namedtuple('Student', ['name', 'age', 'score'])
+# students = [
+#     Student("Ali", 20, 75),
+#     Student("Vali", 21, 85),
+#     Student("Hasan", 19, 90),
+#     Student("Husan", 22, 78),
+#     Student("Zarina", 20, 88)
+# ]
+# for student in students:
+#     if student.score > 80:
+#         print(student)
+
+
+# 2 chi misol
+# from collections import namedtuple
+# Product = namedtuple('Product', ['name', 'price', 'quantity'])
+# products = [
+#     Product("Laptop", 150000, 1),
+#     Product("Phone", 80000, 2),
+#     Product("Headphones", 20000, 3),
+#     Product("Monitor", 120000, 1),
+#     Product("Keyboard", 25000, 2)
+# ]
+# for product in products:
+#     total = product.price * product.quantity
+#     if total > 100000:
+#         print(product.name, "-", total)
+
+# 3 chi misol
+# class EvenNumbers:
+#     def __init__(self, start=1, end=20):
+#         self.current = start
+#         self.end = end
+#
+#     def __iter__(self):
+#         return self
+#
+#     def __next__(self):
+#         while self.current <= self.end:
+#             num = self.current
+#             self.current += 1
+#             if num % 2 == 0:
+#                 return num
+#         raise StopIteration
+
+# 4 chi misol
+# class ReverseIterator:
+#     def __init__(self, data):
+#         self.data = data
+#         self.index = len(data) - 1
+#
+#     def __iter__(self):
+#         return self
+#
+#     def __next__(self):
+#         if self.index >= 0:
+#             value = self.data[self.index]
+#             self.index -= 1
+#             return value
+#         else:
+#             raise StopIteration
+
+# 5 chi misol
+# class GreaterThanFive:
+#     def __init__(self, data):
+#         self.data = data
+#         self.index = 0
+#
+#     def __iter__(self):
+#         return self
+#
+#     def __next__(self):
+#         while self.index < len(self.data):
+#             value = self.data[self.index]
+#             self.index += 1
+#             if value > 5:
+#                 return value
+#         raise StopIteration
+
+# 6 chi misol
+# class EverySecondIterator:
+#     def __init__(self, data):
+#         self.data = data
+#         self.index = 1
+#
+#     def __iter__(self):
+#         return self
+#
+#     def __next__(self):
+#         if self.index < len(self.data):
+#             value = self.data[self.index]
+#             self.index += 2
+#             return value
+#         else:
+#             raise StopIteration
+
+# 7 chi misol
+
+# class PositiveNumbersIterator:
+#     def __init__(self, data):
+#         self.data = data
+#         self.index = 0
+#
+#     def __iter__(self):
+#         return self
+#
+#     def __next__(self):
+#         while self.index < len(self.data):
+#             value = self.data[self.index]
+#             self.index += 1
+#             if value > 0:
+#                 return value
+#         raise StopIteration
+
+# 8 chi misol
+
+# def numbers():
+#     for i in range(1, 11):
+#         yield i
+
+# 9 chi misol
+
+# def even_numbers():
+#     for i in range(2, 51, 2):
+#         yield i
+
+# 10 chi misol
+
+# def my_range(start, end):
+#     current = start
+#     while current < end:
+#         yield current
+#         current += 1
+
+# 11 chi misol
+
+# def squares(N):
+#     for i in range(1, N + 1):
+#         yield i ** 2
+
+# 12 chi misol
+# def divisible_by_3_and_5():
+#     for i in range(1, 101):
+#         if i % 3 == 0 and i % 5 == 0:
+#             yield i
+
+# 13 chi misol
+
+# def vowels(text):
+#     vowels_set = "aeiouAEIOU"
+#     for char in text:
+#         if char in vowels_set:
+#             yield char
+
+# 14 chi misol
+
+# def positive_numbers(lst):
+#     for num in lst:
+#         if num > 0:
+#             yield num
+
+# 15 chi misol
+
+# def odd_dict():
+#     for i in range(1, 16):
+#         if i % 2 != 0:
+#             yield {i: i}
+
+# 16 chi misol
+# def divisible_by_3_dict():
+#     for i in range(1, 51):
+#         if i % 3 == 0:
+#             yield {i: i * 2}
